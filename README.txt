@@ -1,0 +1,1 @@
+ABA (ONYINYECHI) GIFT PORTFOLIO WEBSITE`r`n`r`nUpload index.html to the root of your GitHub Pages repository. Open Settings > Pages, choose Deploy from a branch, select main and /(root), then save. Replace YOUR-GITHUB-USERNAME in the GitHub profile link if desired. The website includes your known LinkedIn profile. Projects and tools can be added as you build your portfolio.

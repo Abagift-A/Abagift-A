@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fcf9">
+  <meta name="description" content="Aba (Onyinyechi) Gift — health worker, educator, and aspiring data analyst. Exploring how data can support health and education.">
+  <title>Aba Gift | Health, Education & Data</title>
+  <style>
+    :root {
+      --ink: #28213d;
+      --muted: #6f6880;
+      --green: #16834a;
+      --green-dark: #0d6336;
+      --pink: #a8dfbf;
+      --peach: #d9f1e1;
+      --mint: #bde7cc;
+      --paper: #f8fcf9;
+      --white: #fff;
+      --line: #dcebe1;
+      --shadow: 0 24px 70px rgba(69, 42, 103, .12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; }
+    a { color: inherit; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin: auto; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+    .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; font-weight: 800; letter-spacing: -.03em; }
+    .brand-mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 14px; background: linear-gradient(135deg, var(--green), #52ad72); color: white; font-size: 20px; box-shadow: 0 8px 20px #7041c244; }
+    nav { display: flex; gap: 26px; align-items: center; }
+    nav a { font-size: 14px; font-weight: 650; text-decoration: none; color: var(--muted); }
+    nav a:hover { color: var(--green); }
+    .hero { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 50px; padding: 76px 0 90px; }
+    .hero::before { content: ""; position: absolute; z-index: -1; width: 390px; height: 390px; right: 0; top: 20px; background: radial-gradient(circle, #d8f0df 0, #eaf7ed 36%, transparent 70%); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; border: 1px solid #ebdafa; border-radius: 999px; padding: 7px 13px; color: var(--green-dark); background: #fff; font-size: 13px; font-weight: 700; }
+    h1 { max-width: 650px; margin: 20px 0 18px; font-size: clamp(42px, 6.3vw, 76px); line-height: 1.04; letter-spacing: -.065em; }
+    h1 span { color: var(--green); }
+    .lead { max-width: 590px; color: var(--muted); font-size: 18px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+    .button { display: inline-flex; justify-content: center; align-items: center; gap: 9px; padding: 12px 18px; border-radius: 13px; text-decoration: none; font-weight: 750; transition: transform .2s, box-shadow .2s; }
+    .button:hover { transform: translateY(-2px); }
+    .primary { color: #fff; background: var(--green); box-shadow: 0 10px 22px #7041c233; }
+    .primary:hover { background: var(--green-dark); }
+    .secondary { border: 1px solid var(--line); background: #fff; color: var(--ink); }
+    .portrait-card { position: relative; min-height: 355px; border-radius: 34px; overflow: hidden; background: linear-gradient(145deg, #e9d9ff, #b9e2c6 58%, #c9ebd3); box-shadow: var(--shadow); display: grid; place-items: center; }
+    .portrait-card::before, .portrait-card::after { content: ""; position: absolute; border-radius: 50%; background: #ffffff4d; }
+    .portrait-card::before { width: 250px; height: 250px; right: -70px; top: -65px; }
+    .portrait-card::after { width: 150px; height: 150px; bottom: -48px; left: -33px; }
+    .avatar { display: grid; place-items: center; width: 180px; height: 180px; border-radius: 50%; background: #ffffff; color: var(--green); font-size: 68px; font-weight: 850; letter-spacing: -.08em; border: 9px solid #ffffffb0; box-shadow: 0 18px 38px #51317425; }
+    .float-tag { position: absolute; padding: 10px 14px; border: 1px solid #fff; border-radius: 14px; background: #ffffffdf; box-shadow: 0 10px 25px #51317418; font-size: 13px; font-weight: 750; }
+    .tag-one { left: 20px; top: 40px; }.tag-two { right: 18px; bottom: 40px; }
+    section { padding: 66px 0; }
+    .section-head { max-width: 640px; margin-bottom: 30px; }
+    .kicker { color: var(--green); font-size: 13px; font-weight: 850; text-transform: uppercase; letter-spacing: .13em; }
+    h2 { margin: 7px 0 10px; font-size: clamp(30px, 4vw, 43px); line-height: 1.15; letter-spacing: -.045em; }
+    .section-head p { margin: 0; color: var(--muted); }
+    .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 22px; }
+    .card { border: 1px solid var(--line); border-radius: 22px; padding: 26px; background: #fff; box-shadow: 0 8px 30px #51317408; }
+    .card p { margin-top: 0; color: var(--muted); }
+    .values { display: grid; gap: 12px; }
+    .value { display: flex; gap: 13px; align-items: flex-start; padding: 13px; border-radius: 15px; background: #f4faf5; }
+    .value-icon { flex: 0 0 38px; height: 38px; display: grid; place-items: center; border-radius: 12px; background: #e2f3e8; font-size: 18px; }
+    .value strong { display: block; }.value small { color: var(--muted); }
+    .interest-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .interest { min-height: 180px; padding: 24px; border-radius: 21px; }
+    .interest:nth-child(1) { background: #f0e8ff; }.interest:nth-child(2) { background: #e8f6ec; }.interest:nth-child(3) { background: #e2f5ed; }
+    .interest .icon { font-size: 27px; }.interest h3 { margin: 12px 0 5px; }.interest p { margin: 0; color: var(--muted); font-size: 14px; }
+    .projects { background: #f2f8f3; }
+    .project-card { display: flex; align-items: center; gap: 20px; padding: 24px; border-radius: 22px; background: #fff; border: 1px dashed #d4c2e9; }
+    .project-icon { flex: 0 0 58px; height: 58px; display: grid; place-items: center; border-radius: 17px; background: #e2f3e8; font-size: 27px; }
+    .project-card h3 { margin: 0 0 5px; }.project-card p { margin: 0; color: var(--muted); }
+    .tool-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .chip { border: 1px solid var(--line); border-radius: 999px; padding: 8px 13px; background: #fff; color: var(--muted); font-size: 13px; font-weight: 700; }
+    .contact-box { display: flex; justify-content: space-between; align-items: center; gap: 26px; padding: 34px; border-radius: 26px; color: #fff; background: linear-gradient(120deg, #5d38a7, #3e9e5f 62%, #72bd86); box-shadow: var(--shadow); }
+    .contact-box h2 { margin-top: 0; }.contact-box p { max-width: 580px; margin-bottom: 0; color: #eaf6ed; }
+    .contact-box .button { flex: 0 0 auto; color: var(--green-dark); background: #fff; }
+    footer { display: flex; justify-content: space-between; gap: 15px; padding: 28px 0 35px; color: var(--muted); font-size: 13px; }
+    footer a { text-decoration: none; color: var(--green); font-weight: 700; }
+    @media (max-width: 760px) { nav { gap: 13px; } nav a { font-size: 12px; } .hero { grid-template-columns: 1fr; padding-top: 48px; gap: 34px; } .portrait-card { min-height: 290px; } .about-grid { grid-template-columns: 1fr; } .interest-grid { grid-template-columns: 1fr; } .interest { min-height: 0; } .contact-box { align-items: flex-start; flex-direction: column; } }
+    @media (max-width: 440px) { .wrap { width: min(100% - 28px, 1100px); } .topbar { align-items: flex-start; flex-direction: column; gap: 14px; } nav { width: 100%; justify-content: space-between; } .hero { padding-top: 34px; } .lead { font-size: 16px; } .project-card { align-items: flex-start; } footer { flex-direction: column; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#home" aria-label="Aba Gift home"><span class="brand-mark">✿</span><span>Aba Gift</span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#interests">Interests</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section class="wrap hero" id="home">
+      <div>
+        <span class="eyebrow">🌷 Health · Education · Data</span>
+        <h1>Hello, I’m <span>Aba.</span></h1>
+        <p class="lead">I’m a health worker and educator exploring how data can help us understand important questions and make better decisions.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://www.linkedin.com/in/aba-gift/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></div>
+      </div>
+      <div class="portrait-card" aria-label="Decorative profile illustration">
+        <span class="float-tag tag-one">📊 Curious about data</span><div class="avatar" aria-label="Initials AG">AG</div><span class="float-tag tag-two">💜 Learning every day</span>
+      </div>
+    </section>
+
+    <section class="wrap" id="about">
+      <div class="section-head"><span class="kicker">A little about me</span><h2>Care, learning, and curiosity.</h2><p>I bring a people-first perspective to my growing interest in data analysis.</p></div>
+      <div class="about-grid">
+        <article class="card"><p>I’m <strong>ABA (Onyinyechi) GIFT</strong>, a health worker and educator based in <strong>Nsukka, Enugu State, Nigeria</strong>. I’m building my data analysis skills and exploring how clear visualizations can make information easier to understand.</p><p>This portfolio will grow as I learn. I’m excited to share practical projects focused on health and education, and to keep improving with each one.</p></article>
+        <div class="card values">
+          <div class="value"><span class="value-icon">🩺</span><div><strong>Health perspective</strong><small>Grounded in care and people’s wellbeing.</small></div></div>
+          <div class="value"><span class="value-icon">📚</span><div><strong>Educator’s mindset</strong><small>Making ideas clear, accessible, and useful.</small></div></div>
+          <div class="value"><span class="value-icon">🔎</span><div><strong>Growing analyst</strong><small>Asking questions and learning from data.</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="interests">
+      <div class="section-head"><span class="kicker">What I’m exploring</span><h2>Turning questions into insight.</h2><p>These are the themes I’m excited to learn about and build projects around.</p></div>
+      <div class="interest-grid">
+        <article class="interest"><span class="icon">📈</span><h3>Data analysis</h3><p>Finding patterns, asking thoughtful questions, and presenting insights clearly.</p></article>
+        <article class="interest"><span class="icon">💗</span><h3>Health & wellbeing</h3><p>Exploring public health information and the factors that support healthier communities.</p></article>
+        <article class="interest"><span class="icon">🌱</span><h3>Education</h3><p>Understanding learning through accessible information and meaningful evidence.</p></article>
+      </div>
+    </section>
+
+    <section class="projects" id="projects"><div class="wrap">
+      <div class="section-head"><span class="kicker">My portfolio</span><h2>Projects are on the way.</h2><p>I’m preparing my first projects. This space will feature the question, approach, and key insight behind each one.</p></div>
+      <article class="project-card"><span class="project-icon">✨</span><div><h3>First project coming soon</h3><p>Check back as I build and share my learning journey.</p></div></article>
+      <div class="tool-chips" aria-label="Areas I am learning"><span class="chip">Data storytelling</span><span class="chip">Visualization</span><span class="chip">Health data</span><span class="chip">Education data</span></div>
+    </div></section>
+
+    <section class="wrap" id="contact"><div class="contact-box"><div><h2>Let’s connect.</h2><p>I’m open to learning opportunities, thoughtful collaboration, and conversations about health, education, and data.</p></div><a class="button" href="https://www.linkedin.com/in/aba-gift/" target="_blank" rel="noopener noreferrer">Find me on LinkedIn ↗</a></div></section>
+  </main>
+  <footer class="wrap"><span>© <span id="year">2026</span> ABA (Onyinyechi) GIFT · Made with care 💜</span><a href="https://www.linkedin.com/in/aba-gift/" target="_blank" rel="noopener noreferrer">LinkedIn</a></footer>
+</body>
+</html>
+
